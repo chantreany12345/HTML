@@ -1,0 +1,27 @@
+*{
+    margin: 15px;
+    padding: 30px;
+    box-sizing: border-box;
+    margin-left: 35%;
+}
+
+body{
+    font-family: sans-serif;
+}
+table {
+    border-collapse: collapse;
+    align-items: center;
+}
+
+table,
+th,
+td {
+    border: 2px solid gray;
+    padding: 10px;
+}
+th,td {
+    padding: 12px;
+    align-items: center;
+}
+
+
